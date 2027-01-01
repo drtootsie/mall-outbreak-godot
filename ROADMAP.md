@@ -7,6 +7,6 @@ Inspired by *Dead Rising*.
 - [x] **Gamepad-First InputMap & Autoloads:** Controller + keyboard actions (`move_*`, `action_*`, `pause`), `GameState`, `AudioManager`, and headless `test_runner.gd`.
 
 ## 2. Core Gameplay & Polish Bolts
-- [ ] **Multi-Wing 3D Mall & Horde:** Entrance Plaza, Food Court, Hardware Store, and dense zombie crowd simulation.
+- [x] **Multi-Wing 3D Mall & Horde:** Entrance Plaza, Food Court, Hardware Store, and dense zombie crowd simulation.
 - [x] **72-Hour Clock & Combo Weapons:** Day/night zombie aggression shift and workbench combo weapon crafting.
 - [ ] **Survivor Escorts & Psychopaths:** AI survivor rescue quests, PP stickers, and timed psychopath boss fights.
