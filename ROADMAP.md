@@ -9,4 +9,4 @@ Inspired by *Dead Rising*.
 ## 2. Core Gameplay & Polish Bolts
 - [x] **Multi-Wing 3D Mall & Horde:** Entrance Plaza, Food Court, Hardware Store, and dense zombie crowd simulation.
 - [x] **72-Hour Clock & Combo Weapons:** Day/night zombie aggression shift and workbench combo weapon crafting.
-- [ ] **Survivor Escorts & Psychopaths:** AI survivor rescue quests, PP stickers, and timed psychopath boss fights.
+- [x] **Survivor Escorts & Psychopaths:** AI survivor rescue quests, PP stickers, and timed psychopath boss fights.
