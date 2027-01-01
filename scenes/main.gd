@@ -46,4 +46,4 @@ func _on_start_pressed() -> void:
 	AudioManager.play_confirm()
 	_status_label.text = "Run active | Seed: %d | Score: %d" % [GameState.run_seed, GameState.score]
 	if is_inside_tree():
-		get_tree().change_scene_to_file("res://scenes/escorts_psychopaths_demo.tscn")
+		get_tree().change_scene_to_file("res://scenes/mall_sandbox.tscn")
